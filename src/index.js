@@ -1,0 +1,10 @@
+import React from 'react';
+import {createRoot} from 'react-dom/client';
+import './App.css';
+const projects=[
+['Listing Support Lab','Real estate SaaS troubleshooting, case ownership and response evaluation using synthetic data.','/listing-support-lab/index.html'],
+['Solar Field Inspector','Solar inspection and technical implementation prototype.','https://github.com/vviletta1/solar-field-inspector'],
+['AI-assisted support resolution','Support workflows and automation concepts.','https://github.com/vviletta1/ai-assisted-support-resolution-system'],
+['Support ticket SQL analysis','Customer support data analysis.','https://github.com/vviletta1/support-ticket-sql-analysis']];
+function App(){return <div className="app"><nav className="nav"><div className="brand"><span/>Violetta Basden</div><div className="links"><a href="#projects">Projects</a><a href="#about">About</a><a href="https://github.com/vviletta1">GitHub</a></div></nav><main><section className="hero"><div className="heroText"><div className="tag">CUSTOMER SOLUTIONS / APPLIED AI</div><h1>Technology that solves real problems.</h1><p>Customer and technical support professional exploring practical AI, software troubleshooting and customer experience.</p><div className="buttons"><a className="btn primary" href="#projects">Explore projects</a><a className="btn" href="/listing-support-lab/index.html">Open support lab</a></div></div></section><section className="section" id="projects"><h2>Selected projects</h2><div className="grid">{projects.map(([name,description,url])=><article className="card" key={name}><h3>{name}</h3><p>{description}</p><div className="cardBtns"><a href={url}>View project</a></div></article>)}</div></section><section className="section" id="about"><h2>About</h2><p>My work connects customer support, technical investigation and AI education through hands-on portfolio prototypes.</p></section></main><footer>Violetta Basden · Independent portfolio</footer></div>}
+createRoot(document.getElementById('root')).render(<App/>);
